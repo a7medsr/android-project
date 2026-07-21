@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">firstappxmlversion</string>
+    <string name="roll">Roll</string>
+    <string name="chess">Chess Board</string>
+    <string name="back_to_dice">Back to Dice</string>
+    <string name="share">Share</string>
+</resources>
